@@ -1,4 +1,4 @@
-version=1
+version=2.4
 
 # This file caches language service data to improve the performance of C# Dev Kit.
 # It is not intended for manual editing. It can safely be deleted and will be
@@ -8,23 +8,27 @@ version=1
 #   "dotnet.projectsystem.cacheInProjectFolder": true
 
 [project]
+project=NecronComp.csproj
 language=C#
 primary
 lastDtbSucceeded
 
 [properties]
 AssemblyName=NecronComp
-CommandLineArgsForDesignTimeEvaluation=-langversion:latest -define:TRACE
-CompilerGeneratedFilesOutputPath=
+BaseIntermediateOutputPath=obj/
+BaseOutputPath=bin/
+DebugSymbols=false
+HotReloadBrowserToolsEnabled=false
+IntermediateOutputPath=obj/Debug/
 MaxSupportedLangVersion=7.3
+Optimize=false
+OutputType=Library
 ProjectAssetsFile=<PATH>obj/project.assets.json
 RootNamespace=NecronComp
-RunAnalyzers=
-RunAnalyzersDuringLiveAnalysis=
-SolutionPath=*Undefined*
+TargetFramework=net472
 TargetFrameworkIdentifier=.NETFramework
+TargetFrameworkVersion=v4.7.2
 TargetPath=<PATH>../../../Assemblies/NecronComp.dll
-TargetRefPath=
 TemporaryDependencyNodeTargetIdentifier=net472
 
 [commandLineArguments]
@@ -42,7 +46,7 @@ TemporaryDependencyNodeTargetIdentifier=net472
 /debug-
 /filealign:512
 /optimize-
-/out:obj\Debug\NecronComp.dll
+/out:obj/Debug/NecronComp.dll
 /subsystemversion:6.00
 /target:library
 /warnaserror-
@@ -52,6 +56,7 @@ TemporaryDependencyNodeTargetIdentifier=net472
 /warnaserror+:NU1605
 
 [sourceFiles]
+obj/Debug/.NETFramework,Version=v4.7.2.AssemblyAttributes.cs
 AssemblyInfo.cs
 CompAbilityEffect_TransmuteNecron.cs
 CompHediffAura.cs
@@ -65,17 +70,10 @@ ModExtension_BulletArmorDegrade.cs
 ModExtension_NecrodemisInfection.cs
 NecronStartPatch.cs
 NecronUtility.cs
-obj/Debug/.NETFramework,Version=v4.7.2.AssemblyAttributes.cs
 Pawn_PostApplyDamage_ArmorDegrade.cs
 
 [metadataReferences]
-../../../../../
- ../../workshop/content/294100/2009463077/Current/Assemblies/0Harmony.dll
- RimWorldWin64_Data/Managed/
-  Assembly-CSharp.dll
-  UnityEngine.CoreModule.dll
-<NUGET>/microsoft.netframework.referenceassemblies.net472/1.0.3/build/.NETFramework/v4.7.2/
- Facades/netstandard.dll
+<NETFXREF>/v4.7.2/
  mscorlib.dll
  System.Core.dll
  System.Data.dll
@@ -87,5 +85,12 @@ Pawn_PostApplyDamage_ArmorDegrade.cs
  System.Xml.dll
  System.Xml.Linq.dll
 
+[analyzerReferences]
+
 [analyzerConfigFiles]
 obj/Debug/NecronComp.GeneratedMSBuildEditorConfig.editorconfig
+
+[projectReferences]
+
+[capabilities]
+Pack
