@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+	Necron apparel category: GrimWorld > Necrons. The GrimWorld root (GW_Apparel) lives in GrimWorld Framework.
+-->
+<Defs>
+	<ThingCategoryDef>
+		<defName>GW_Apparel_Necrons</defName>
+		<label>Necrons</label>
+		<parent>GW_Apparel</parent>
+	</ThingCategoryDef>
+</Defs>

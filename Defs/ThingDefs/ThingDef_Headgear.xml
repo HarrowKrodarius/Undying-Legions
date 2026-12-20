@@ -2,6 +2,9 @@
 
 	<ThingDef ParentName="HatMakeableBase">
 		<defName>GW40k_Necron_Shackle</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_Necrons</li>
+		</thingCategories>
 		<label>shackle</label>
 		<description>A shackle.</description>
 		<techLevel>Ultra</techLevel>

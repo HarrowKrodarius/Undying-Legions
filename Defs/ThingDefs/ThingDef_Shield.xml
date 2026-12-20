@@ -1,6 +1,10 @@
 <Defs>
 
 	<ThingDef ParentName="GWShieldBase" Name="GWNecronShieldBase" Abstract="true">
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_Necrons</li>
+			<li>GW_Shield</li>
+		</thingCategories>
 		<description>Necron Shield</description>
 		<apparel>
 			<drawData>

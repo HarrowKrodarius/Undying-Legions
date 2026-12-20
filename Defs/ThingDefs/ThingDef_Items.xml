@@ -207,6 +207,9 @@
 	     Grants GW40k_MindshackleArtifact ability; the ability destroys this item on cast. -->
 	<ThingDef ParentName="ApparelBase">
 		<defName>GW40k_MindshackleScarabsArtifact</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_Necrons</li>
+		</thingCategories>
 		<thingClass>GW40K_Necrons.MindshackleArtifactApparel</thingClass>
 		<label>Mindshackle Scarabs</label>
 		<description>An Archeotech capsule of Mindshackle Scarabs — dormant nanomachines suspended in a magnetic field, coiled to launch on command. A Necron Overlord can slot this into their artifact housing and unleash a single wave of scarabs at a target, burrowing into the brain stem to claim ownership of the victim.\n\nSingle use. The capsule is consumed on activation.\n\n&lt;color=#E5A04C&gt;Artifact&lt;/color&gt;</description>
@@ -246,6 +249,9 @@
 
 	<ThingDef ParentName="ApparelBase">
 		<defName>GW40K_GaussCapacitorPack</defName>
+		<thingCategories Inherit="False">
+			<li>GW_Apparel_Necrons</li>
+		</thingCategories>
 		<label>gauss capacitor pack</label>
 		<description>A compact gauss particle-energy matrix housed in a wearable back-pack harness. Recovered or reverse-engineered from Necron technology, this device stores a reservoir of gauss energy, allowing the wearer to operate Archeotech gauss weapons without an integrated capacitor.\n\nThe pack charges from power grid batteries and discharges slowly over time. It does not support core-flux conversion — only Necrons with biological cores can utilise that process.</description>
 		<graphicData>
